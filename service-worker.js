@@ -3,7 +3,7 @@
 //  Handles caching for offline functionality
 // ═══════════════════════════════════════════════════════════════════════
 
-const CACHE_NAME = 'docmind-v1.0.6';
+const CACHE_NAME = 'docmind-v1.0.7';
 const IS_DEV = false; // Set to true for debugging
 
 // Files to cache for offline use
@@ -11,7 +11,12 @@ const STATIC_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './styles/main.css',
+  './styles/base.css',
+  './styles/layout.css',
+  './styles/sidebar.css',
+  './styles/chat.css',
+  './styles/modals.css',
+  './styles/responsive.css',
   './js/firebase.js',
   './js/utils.js',
   './js/providers.js',

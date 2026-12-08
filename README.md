@@ -15,7 +15,12 @@ A lightweight, serverless Progressive Web App (PWA) for chatting with documents 
 │       ├── icon-192.png        # PWA icon (192x192)
 │       └── icon-512.png        # PWA icon (512x512)
 ├── styles/
-│   └── main.css                # Application styles and provider theme tokens
+│   ├── base.css                # Theme tokens, body/selection guards, scrollbars, animations
+│   ├── layout.css              # Header, provider toggle, user dropdown, main grid, toasts
+│   ├── sidebar.css             # API cards, model select, upload zone, settings, doc card
+│   ├── chat.css                # Chat area, message bubbles, typing indicator, input bar
+│   ├── modals.css              # Splash screen, auth overlay, history drawer, help modal
+│   └── responsive.css          # Tablet (<=900px) and mobile (<=600px) overrides
 ├── js/
 │   ├── firebase.js             # Firebase Auth & Cloud Firestore session/chunk storage
 │   ├── utils.js                # Shared state, themes, markdown, PDF.js, chunking
