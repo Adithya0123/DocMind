@@ -3,17 +3,24 @@
 //  Handles caching for offline functionality
 // ═══════════════════════════════════════════════════════════════════════
 
-const CACHE_NAME = 'docmind-v1.0.5';
+const CACHE_NAME = 'docmind-v1.0.6';
 const IS_DEV = false; // Set to true for debugging
 
 // Files to cache for offline use
 const STATIC_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/favicon.png',
-  '/icon-192.png',
-  '/icon-512.png',
+  './',
+  './index.html',
+  './manifest.json',
+  './styles/main.css',
+  './js/firebase.js',
+  './js/utils.js',
+  './js/providers.js',
+  './js/history.js',
+  './js/auth.js',
+  './js/app.js',
+  './assets/icons/favicon.png',
+  './assets/icons/icon-192.png',
+  './assets/icons/icon-512.png',
 ];
 
 function log(...args) {
@@ -75,7 +82,7 @@ self.addEventListener('fetch', event => {
         })
         .catch(() => {
           // Offline — serve cached app shell
-          return caches.match('/index.html').then(res => res || caches.match('/'));
+          return caches.match('./index.html').then(res => res || caches.match('./'));
         })
     );
     return;
